@@ -1,0 +1,5 @@
+Zomato Data Analysis Project — Resume summary (paste as-is):
+
+- Performed end-to-end analysis on Zomato orders dataset (500 records): data cleaning, exploratory analysis, and advanced SQL reporting.
+- Implemented monthly revenue trends, AOV (Average Order Value), RFM-style customer segmentation, peak order hours, and delivery-time vs rating analysis.
+- Delivered actionable insights to improve delivery efficiency and customer retention. Tools: MySQL, SQL queries, pandas, Tableau (optional).
