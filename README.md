@@ -23,7 +23,7 @@ This is an advanced end-to-end data analysis project built around a simulated Zo
    df = pd.read_csv('data/zomato_orders_500.csv')
    ```
 3. Run SQL scripts in order: `create_table.sql`, `data_cleaning.sql`, `advanced_queries.sql`.
-4. Visualize results in Tableau / PowerBI / matplotlib / seaborn.
+4. Visualize results in Tableau.
 
 ## Author
 **Sanjeet Kumar** — Aspirant Data Analyst
